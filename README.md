@@ -1,8 +1,15 @@
 # 🍔 Foody Buddy
 
-A mobile-first,clickable prototype of a **campus group-ordering application** that helps hostel students save money by sharing delivery costs. Students can join nearby group orders, add their own food items, and pay only for their individual order while the delivery fee is split among participants.
+A mobile-first, clickable prototype of a **campus group-ordering application** that helps hostel students save money by sharing delivery costs. Students can join nearby group orders, add their own food items, and pay only for their individual order while the delivery fee is split among participants.
 
 > **Status:** Academic concept prototype. This project is created for educational purposes only. It is not affiliated with or endorsed by any food-delivery platform. All restaurants, prices, users, and transactions shown are fictional. No real payments or student verification take place.
+
+---
+
+## 🌐 Live Demo
+
+**Try the application here:**  
+🔗 https://priyanka12324.github.io/foody-buddy/
 
 ---
 
@@ -85,7 +92,7 @@ https://<username>.github.io/<repository-name>/
 
 ## 📁 Project Structure
 
-```
+```text
 index.html          Application entry point
 css/
  └── style.css      Mobile-first styling
@@ -159,7 +166,7 @@ The following features are intentionally outside the current scope:
 
 ## 📄 Development Note
 
-This project was developed as an academic prototype to demonstrate the concept of collaborative campus food ordering. Modern development tools were used to assist with implementation, while the project structure, feature customization, testing, documentation, and final design decisions were completed by the project author.
+This project was developed as an academic prototype to demonstrate the concept of collaborative campus food ordering. Modern development tools were used to assist with implementation, while the project structure, feature customization, testing, documentation, and final design decisions were completed by the project team.
 
 ---
 
@@ -169,13 +176,14 @@ This project is licensed under the **MIT License**.
 
 See the `LICENSE` file for more information.
 
+---
+
+## 👥 Contributors
+
+- **Vanshika Ahuja**
+- **Priyanka Rawat**
+- **Lopamudra Batabyal**
 
 ---
 
-
-
 ⭐ *If you found this project interesting, consider giving it a star!*
-Contributor
-1)Lopamudra Batabyal
-2)Vanshika Ahuja
-3)Priyanka Rawat
