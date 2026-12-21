@@ -175,3 +175,7 @@ See the `LICENSE` file for more information.
 
 
 ⭐ *If you found this project interesting, consider giving it a star!*
+Contributor
+1)Lopamudra Batabyal
+2)Vanshika Ahuja
+3)Priyanka Rawat
