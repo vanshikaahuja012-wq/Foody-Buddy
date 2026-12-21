@@ -1,6 +1,6 @@
 # 🍔 Foody Buddy
 
-A mobile-first, clickable prototype of a **campus group-ordering application** that helps hostel students save money by sharing delivery costs. Students can join nearby group orders, add their own food items, and pay only for their individual order while the delivery fee is split among participants.
+A mobile-first,clickable prototype of a **campus group-ordering application** that helps hostel students save money by sharing delivery costs. Students can join nearby group orders, add their own food items, and pay only for their individual order while the delivery fee is split among participants.
 
 > **Status:** Academic concept prototype. This project is created for educational purposes only. It is not affiliated with or endorsed by any food-delivery platform. All restaurants, prices, users, and transactions shown are fictional. No real payments or student verification take place.
 
